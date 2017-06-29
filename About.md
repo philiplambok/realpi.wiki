@@ -1,0 +1,1 @@
+If you new in php programming and intresting to learn MVC Pattern, this project to you. This project is build with learning reason so this project have simple core code. Suitable to learn!
